@@ -22,6 +22,7 @@ To update the ```BuildingsPy``` python package, proceed as follows:
    # The full version, including alpha/beta/rc tags.
    release = "1.1.1"
    ```
+1. In ```doc/source/install.rst```, update the version numbers.
 1. Set environment variables and delete temporary files by running from ```BuildingsPy``` the commands
    ```bash
    export PYTHONPATH=${PYTHONPATH}:`pwd`
