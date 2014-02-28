@@ -47,3 +47,12 @@ To update the ``BuildingsPy`` python package, proceed as follows:
 
 #. Upload the ``.egg``, ``.zip`` and ``.tar.gz`` from ``dist`` to
    https://pypi.python.org/pypi/buildingspy
+
+#. Update http://simulationresearch.lbl.gov/modelica/Download
+
+#. Tag the version in git using
+
+   .. code-block:: bash
+
+      git tag -a v1.4.0 -m "Tagged version 1.4.0"
+      git push origin --tags
