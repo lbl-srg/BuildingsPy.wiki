@@ -37,16 +37,13 @@ To update the ``BuildingsPy`` python package, proceed as follows:
       export PYTHONPATH=``pwd`` 
       find . \( -name '\*~' -or -name '.DS\_Store' \) -delete 
 
-#. Run
+#. Run the following commands (which runs regression tests, doc tests, generates the documentation and posts the files to pypi.
 
    .. code-block:: bash
 
        make dist
        postBuildingsPyToWeb.sh
-       python setup.py sdist register
 
-#. Upload the ``.egg``, ``.zip`` and ``.tar.gz`` from ``dist`` to
-   https://pypi.python.org/pypi/buildingspy
 
 #. Update http://simulationresearch.lbl.gov/modelica/Download
 
