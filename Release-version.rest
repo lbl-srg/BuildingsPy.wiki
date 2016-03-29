@@ -35,7 +35,7 @@ To update the ``BuildingsPy`` python package, proceed as follows:
    .. code-block:: bash
 
       export PYTHONPATH=``pwd`` 
-      find . ( -name '\*~' -or -name '.DS\_Store' ) -delete 
+      find . \( -name '\*~' -or -name '.DS\_Store' \) -delete 
 
 #. Run
 
