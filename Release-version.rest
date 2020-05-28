@@ -49,12 +49,13 @@ To update the ``BuildingsPy`` python package, proceed as follows:
        make upload       # This can be done once only, uploads to https://www.pypi.org
        postBuildingsPyToWeb.sh
 
-
-#. Update http://simulationresearch.lbl.gov/modelica/Download
-
 #. Tag the version in git using
 
    .. code-block:: bash
 
       git tag -a v1.4.0 -m "Tagged version 1.4.0"
       git push origin --tags
+
+#. Enter the release at https://github.com/lbl-srg/BuildingsPy/releases
+
+#. Update https://simulationresearch.lbl.gov/modelica/download.html
