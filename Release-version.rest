@@ -45,8 +45,8 @@ To update the ``BuildingsPy`` python package, proceed as follows:
    .. code-block:: bash
 
        make dist
-       make upload-test  # This can be done once only and will upload to https://test.pypi.org/project/buildingspy/
-       make upload
+       make upload-test  # This can be done once only, uploads to https://test.pypi.org
+       make upload       # This can be done once only, uploads to https://www.pypi.org
        postBuildingsPyToWeb.sh
 
 
