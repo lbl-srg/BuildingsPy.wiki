@@ -1,12 +1,12 @@
 To update the ``BuildingsPy`` python package, proceed as follows:
 
-#. In ``BuildingsPy/setup.py``, update the version number in the section
+#. In ``BuildingsPy/VERSION``, update the version number in the section
 
    .. code-block:: python
 
-      setup(
-      name = "buildingspy",
-      version = "1.1.0",
+      3.0.0
+
+   For development versions, use 3.0.dev0
 
 #. Update the file ``BuildingsPy/CHANGES.txt``, in particular, include
    the release date as
