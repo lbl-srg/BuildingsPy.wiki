@@ -8,7 +8,7 @@ To update the ``BuildingsPy`` python package, proceed as follows:
 
    For development versions, use 3.0.dev0
 
-#. Update the file ``BuildingsPy/CHANGES.txt``, in particular, include
+#. Update the file ``buildingspy/CHANGES.txt``, in particular, include
    the release date as
 
    .. code-block:: rst
