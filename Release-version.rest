@@ -1,6 +1,6 @@
 To update the ``BuildingsPy`` python package, proceed as follows:
 
-#. In ``BuildingsPy/VERSION``, update the version number in the section
+#. In ``buildingspy/VERSION``, update the version number in the section
 
    .. code-block:: python
 
