@@ -29,7 +29,7 @@ To update the ``BuildingsPy`` python package, proceed as follows:
    .. code-block:: bash
 
       export PYTHONPATH=`pwd`
-      find . \( -name '\*~' -or -name '.DS\_Store' -or -name '*.pyc' -or -name '__pycache__' \) -delete
+      git clean -f -x -d
 
 #. Run the following commands (which runs regression tests, doc tests, generates the documentation and posts the files to pypi.
 
