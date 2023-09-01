@@ -21,9 +21,14 @@ To update the ``BuildingsPy`` python package, proceed as follows:
       - Added ...
 
 #. Commit and push the changes to the repository, and make sure the
-   regression tests work without error.
+   regression tests work without error by running
+  
+   .. code-block:: bash
+  
+      export PYTHONPATH=`pwd`
+      make unittest doctest
 
-#. Set environment variables and delete temporary files by running from
+#. Delete temporary files by running from
    ``BuildingsPy`` the commands
 
    .. code-block:: bash
