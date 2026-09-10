@@ -22,18 +22,38 @@ To update the ``BuildingsPy`` python package, proceed as follows:
 
 #. Commit and push the changes to the repository, and make sure the
    regression tests work without error by running
-  
+
    .. code-block:: bash
-  
-      export PYTHONPATH=`pwd`
+
+      [ -n "${VIRTUAL_ENV}" ] && deactivate; true
+      rm -rf .venv
+      python3 -m venv .venv
+      source .venv/bin/activate
+      pip install --upgrade pip
+      pip install -r requirements.txt
+      pip install -e .
       make unittest doctest
+      deactivate
+
+#. Verify the documentation builds without error by running
+
+   .. code-block:: bash
+
+      [ -n "${VIRTUAL_ENV}" ] && deactivate; true
+      rm -rf doc/.venv
+      python3 -m venv doc/.venv
+      source doc/.venv/bin/activate
+      pip install --upgrade pip
+      pip install -r requirements.txt
+      pip install -r doc/requirements.txt
+      (cd doc && make html linkcheck)
+      deactivate
 
 #. Delete temporary files by running from
    ``BuildingsPy`` the commands
 
    .. code-block:: bash
 
-      export PYTHONPATH=`pwd`
       git clean -f -x -d
 
 #. Run the following commands (which runs regression tests, doc tests, generates the documentation and posts the files to pypi.
