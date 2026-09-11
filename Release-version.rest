@@ -21,33 +21,19 @@ To update the ``BuildingsPy`` python package, proceed as follows:
       - Added ...
 
 #. Commit and push the changes to the repository, and make sure the
-   regression tests work without error by running
+   regression tests work without error by running the command below.
+   Note that the `makefile` sets up and activates for each target the
+   virtual environment.
 
    .. code-block:: bash
 
-      [ -n "${VIRTUAL_ENV}" ] && deactivate; true
-      rm -rf .venv
-      python3 -m venv .venv
-      source .venv/bin/activate
-      pip install --upgrade pip
-      pip install -r requirements.txt
-      pip install -e .
       make unittest doctest
-      deactivate
 
 #. Verify the documentation builds without error by running
 
    .. code-block:: bash
 
-      [ -n "${VIRTUAL_ENV}" ] && deactivate; true
-      rm -rf doc/.venv
-      python3 -m venv doc/.venv
-      source doc/.venv/bin/activate
-      pip install --upgrade pip
-      pip install -r requirements.txt
-      pip install -r doc/requirements.txt
-      (cd doc && make html linkcheck)
-      deactivate
+      make doc
 
 #. Delete temporary files by running from
    ``BuildingsPy`` the commands
